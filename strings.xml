@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Facilita Driver</string>
+    <string name="accessibility_service_description">Lê apenas informações visíveis de ofertas de corridas (valor, distância e tempo) na Uber, 99 e inDrive para calcular a rentabilidade. Não clica automaticamente e não coleta senhas, mensagens ou dados pessoais.</string>
+</resources>

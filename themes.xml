@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FacilitaDriver" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/facilita_black</item>
+        <item name="android:statusBarColor">@color/facilita_black</item>
+        <item name="android:navigationBarColor">@color/facilita_black</item>
+    </style>
+</resources>

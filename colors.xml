@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="facilita_black">#FF0B0D0E</color>
+    <color name="facilita_surface">#FF14171A</color>
+    <color name="facilita_green">#FF22C55E</color>
+    <color name="facilita_yellow">#FFFACC15</color>
+    <color name="facilita_red">#FFEF4444</color>
+    <color name="facilita_white">#FFF7F8F9</color>
+</resources>
